@@ -3,13 +3,12 @@
 
 # Currently released versions of this mod:
 0.0.1 - Pico Beta
-
-# Currently planned releases up until Demo 1:
 0.0.2 - Pico Beta 2
 
-0.0.3 - Normal Mode Beta
+# Currently planned releases up until Demo 1:
+0.0.3 - Erect Mode Beta
 
-0.0.4 - Erect Mode Beta
+0.0.4 - Normal Mode Beta
 
 0.0.5 - A beta that is probably gonna be very close to the final Demo 1, if not the exact same.
 
