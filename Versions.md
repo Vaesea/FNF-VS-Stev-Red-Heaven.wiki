@@ -3,6 +3,7 @@
 
 # Currently released versions of this mod:
 0.0.1 - Pico Beta
+
 0.0.2 - Pico Beta 2
 
 # Currently planned releases up until Demo 1:
