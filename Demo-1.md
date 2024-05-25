@@ -13,7 +13,7 @@ Charts: In Progress
 
 Erect Charts: In Progress
 
-Pico Charts: In Progress
+Pico Charts: Done
 
 Songs: Done
 
