@@ -8,9 +8,8 @@
 
 0.0.3 - Erect Mode Beta
 
-# Currently planned releases up until Demo 1:
-0.0.4 - Normal Mode Beta
+0.0.4 - Possible Release 1
 
-0.0.5 - A beta that is probably gonna be very close to the final Demo 1, if not the exact same.
+# Currently planned releases up until Demo 1:
 
 0.1.0 - Demo 1
