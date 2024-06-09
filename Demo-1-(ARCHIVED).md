@@ -9,9 +9,9 @@ This is almost done, the release date should be Early-June 2024.
 
 PROGRESS:
 
-Charts: In Progress
+Charts: Done
 
-Erect Charts: In Progress
+Erect Charts: Done
 
 Pico Charts: Done
 
