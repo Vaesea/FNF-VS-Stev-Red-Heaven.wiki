@@ -14,7 +14,11 @@
 
 # Currently planned versions up until Demo 2
 0.1.1 - Improvements Beta (Beta 5)
+
 0.1.2 - 2904802948 Beta (Beta 6)
+
 0.1.3 - Freeplay Menu Beta (Beta 7)
+
 0.1.4 - Pre-Release 2 (Beta 8)
+
 0.1.5 - Demo 1.5
